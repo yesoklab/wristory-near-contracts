@@ -1,0 +1,14 @@
+{
+    "token_id":  "1",
+    "receiver_id":  "wristory.near",
+    "token_metadata":  {
+                           "media":  "https://amaranth-legal-sole-30.mypinata.cloud/ipfs/bafybeidkwwrjxuxnubkksck3y5bty3b6jk6a42dp7ivmqwa6xtjm5vqrgm",
+                           "title":  "WRISTORY AI Agent 3D Security Architecture #1",
+                           "description":  "Interactive 3D WebGL PBR Generative Artwork visualizing NEAR Protocol Zero-Trust User-Owned AI Agent Security Pipeline.",
+                           "extra":  "{\"animation_url\":\"https://amaranth-legal-sole-30.mypinata.cloud/ipfs/bafybeicu7jpj5sqxytaipgm4eo6ifolpqgjfbk4qdqwoxjulzsinfrvljm?token_id=1\\u0026hash=0x1443a9f8c2d7e60b112233445566778899aabbccddeeff001122334455667788\",\"attributes\":[{\"value\":\"Zero-Trust 4-Stage Pipeline\",\"trait_type\":\"Architecture\"},{\"value\":\"Hardware TEE Neural Mesh\",\"trait_type\":\"Enclave\"},{\"value\":\"Decentralized MPC 3-Node\",\"trait_type\":\"Signing\"},{\"value\":\"BUSTERS v2 (busters2.wristory.near)\",\"trait_type\":\"Companion Utility\"}]}",
+                           "copies":  1
+                       },
+    "perpetual_royalties":  {
+                                "wristory.near":  500
+                            }
+}

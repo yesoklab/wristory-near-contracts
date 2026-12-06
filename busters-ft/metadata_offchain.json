@@ -1,0 +1,13 @@
+{
+  "name": "Cyber Ghostbuster",
+  "symbol": "BUSTERS",
+  "contract": "busters2.wristory.near",
+  "network": "near-mainnet",
+  "spec": "ft-1.0.0",
+  "decimals": 18,
+  "total_supply": "1000000000000000000000000000",
+  "description": "Cyber Ghostbuster (BUSTERS v2) is a fixed-supply NEP-141 utility token powering the WRISTORY User-Owned AI Agent Security Architecture on NEAR Protocol. Holders stake BUSTERS to unlock tiered AI Agent Security Shields (Session Key Guardrails, Hardware TEE Enclaves, and MPC Chain Signatures), permanently burn BUSTERS for verifiable on-chain security audits, and incentivize white-hat threat hunters via a decentralized bounty and rogue-agent slashing vault.",
+  "creator": "YesOkLab | WRISTORY Project",
+  "owner_id": "wristory.near",
+  "explorer": "https://nearblocks.io/address/busters2.wristory.near"
+}

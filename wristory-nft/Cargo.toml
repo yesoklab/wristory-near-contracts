@@ -1,0 +1,21 @@
+[package]
+name = "wristory_nft"
+version = "1.0.0"
+edition = "2021"
+description = "WRISTORY User-Owned AI Agent 3D Security Architecture - NEAR Protocol NEP-171/177/178/181/199 Generative NFT Smart Contract"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+near-sdk = "5.30.2"
+near-contract-standards = "5.30.1"
+
+[profile.release]
+codegen-units = 1
+opt-level = "z"
+lto = true
+debug = false
+panic = "abort"
+overflow-checks = true
+strip = "symbols"

@@ -1,0 +1,13 @@
+{
+  "owner_id": "wristory.near",
+  "default_royalty_bps": 500,
+  "metadata": {
+    "spec": "nft-1.0.0",
+    "name": "WRISTORY: User-Owned AI Agent Security Architecture",
+    "symbol": "WAGSEC",
+    "icon": null,
+    "base_uri": null,
+    "reference": null,
+    "reference_hash": null
+  }
+}
